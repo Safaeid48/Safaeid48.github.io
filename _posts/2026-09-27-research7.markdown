@@ -17,7 +17,7 @@ notes: '* Equal supervision &nbsp;·&nbsp; ‡ Work done outside role at Amazon'
 arxiv: https://arxiv.org/abs/2609.33200
 thumb: images/papers/opasd/thumb.webp
 image: images/papers/opasd/thumb.webp
-summary: "On-policy self-distillation tells a student what to predict, but not where to look. OPASD adds solution-conditioned attention distillation, projecting a privileged teacher's attention onto student-visible context. It beats token-only OPSD by 4.98–8.40 points across three Qwen3 sizes while cutting rollout tokens by 73.9%."
+summary: "OPASD distills teacher attention to improve math reasoning accuracy by 4.98 to 8.40 percentage points while using 73.9% fewer rollout tokens."
 tldr: "A privileged teacher that has seen the verified solution knows not only what token comes next but also which earlier steps matter. OPASD distills that attention too, after projecting it onto the context the student can actually see, and gets more accurate, shorter, and cheaper reasoning."
 stats:
   - value: "+8.40"

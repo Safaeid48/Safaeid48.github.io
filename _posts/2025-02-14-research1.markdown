@@ -17,7 +17,7 @@ paper: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0316298
 code: https://github.com/rabeya-akter/SignLanguageTranslation
 thumb: images/papers/signformer-gcn/thumb.webp
 image: images/papers/signformer-gcn/thumb.webp
-summary: "SignFormer-GCN jointly encodes RGB video with a transformer and skeletal keypoints with an STGCN-LSTM, capturing both broad context and fine-grained body motion. It delivers competitive gloss-free translation on German, American, and Bangla sign language benchmarks with only 9.43M parameters."
+summary: "SignFormer-GCN combines video and skeletal motion for competitive gloss-free translation of Bangla, American, and German Sign Languages with 9.43 million parameters."
 tldr: "Transformers over RGB capture context but miss the skeleton's graph structure. SignFormer-GCN adds a spatio-temporal graph stream over keypoints, so the model sees both what the scene looks like and how the body moves."
 stats:
   - value: "19.75"

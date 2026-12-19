@@ -16,7 +16,7 @@ arxiv: https://arxiv.org/abs/2511.12702
 code: https://github.com/Safaeid48/CountOCC
 thumb: images/papers/countocc/thumb.webp
 image: images/papers/countocc/thumb.webp
-summary: "State-of-the-art counters only count what they can see. CountOCC reconstructs the features of hidden objects from visible context and text/exemplar priors, and enforces attention consistency between occluded and unoccluded views. It sets a new state of the art on our occlusion benchmarks FSC-147-OCC and CARPK-OCC, and on CAPTURe-Real."
+summary: "CountOCC reconstructs features of hidden objects and aligns attention across occluded and unoccluded views, reducing counting error across benchmarks."
 tldr: "Under occlusion, a backbone encodes the occluder, not the objects behind it. CountOCC rebuilds features at occluded locations from visible fragments plus text and exemplar priors, and trains the occluded view to attend like the clean view."
 stats:
   - value: "−20.8%"

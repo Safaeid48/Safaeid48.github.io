@@ -13,7 +13,7 @@ authors: 'Shahriar Elahi Dhruvo, Mohammad Akhlaqur Rahman, Manash Kumar Mandal, 
 arxiv: https://arxiv.org/abs/2308.15402
 thumb: images/papers/bornil/thumb.webp
 image: images/papers/bornil/thumb.webp
-summary: "Bornil is an open-source platform for recording, annotating, and validating multilingual sign language data. It was used to build BornilDB v1.0, the largest Bangladeshi Sign Language dataset (73 hours, 21,000+ samples), with recognition benchmarks for this low-resource setting."
+summary: "Bornil crowdsources and validates sign language data. The platform was used to build BornilDB, with 73 hours of Bangladeshi Sign Language recordings."
 tldr: "Sign language AI is bottlenecked by data. Bornil lets signers record, annotators label at sentence and gloss level, and validators check quality, all in one crowdsourcing platform."
 stats:
   - value: "73 h"

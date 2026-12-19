@@ -16,7 +16,7 @@ arxiv: https://arxiv.org/abs/2509.23155
 code: https://github.com/Safaeid48/LaGEA
 thumb: images/papers/lagea/thumb.webp
 image: images/papers/lagea/thumb.webp
-summary: "LAGEA turns structured vision-language-model reflections on a robot's own failures into temporally grounded, progress-based shaping rewards. It localizes the decisive moments of an episode, aligns feedback with visual states, and fades the guidance as the policy improves, outperforming FuRL on Meta-World MT10 and Fetch."
+summary: "LAGEA turns vision-language feedback on robot failures into rewards that improve manipulation success and speed up learning."
 tldr: "A similarity score summarizes the outcome, not the cause. LAGEA asks a VLM to diagnose why an episode failed using a fixed error schema, anchors that diagnosis to the key frames where it happened, and turns it into a shaping reward that fades as the robot gets competent."
 stats:
   - value: "80.0%"

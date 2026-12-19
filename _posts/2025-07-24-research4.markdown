@@ -17,7 +17,7 @@ arxiv: https://arxiv.org/abs/2508.04251
 code: https://github.com/Safaeid48/T3Time
 thumb: images/papers/t3time/thumb.webp
 image: images/papers/t3time/thumb.webp
-summary: "T3Time reads a time series three ways (temporal, spectral, and through an LLM prompt), gates temporal versus spectral features by forecast horizon, and fuses modalities with adaptively weighted cross-modal attention heads. It sets the best MSE on 7 of 8 long-term benchmarks and stays strong with only 5–10% of the training data."
+summary: "T3Time combines temporal, spectral, and language features to forecast time series, achieving the lowest mean squared error on seven of eight long-term benchmarks."
 tldr: "Short-horizon forecasts need local detail; long-horizon forecasts need periodic structure. T3Time adds a frequency branch to time-and-language models, lets a horizon-aware gate decide how to mix them, and aligns everything with multiple adaptively weighted cross-modal heads."
 stats:
   - value: "7 / 8"

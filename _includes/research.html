@@ -3,35 +3,35 @@
   <div class="section__head">
     <h2 class="section__title" id="research-heading">Research</h2>
   </div>
-  <p class="research-intro">Most agents learn from outcomes, which tell them <em>whether</em> they succeeded but not <em>why</em>. My work gives an agent richer signals across the three abilities it needs. To <strong>reason</strong>, it learns where to look, not just which answer is right. To <strong>perceive</strong>, it fuses modalities so that one view fills in what another misses. To <strong>act</strong>, it learns why it failed, as a vision–language model turns its mistakes into rewards.</p>
+  <p class="research-intro">My work studies how to improve reasoning through post-training, use feedback to guide reinforcement learning, and learn representations that preserve useful evidence across modalities. Across these areas, I aim to help models learn more efficiently and transfer what they learn to new tasks.</p>
 
   <div class="threads">
     <article class="thread thread--1">
-      <p class="thread__num">01 · Reason</p>
-      <h3 class="thread__title">Reinforcement Learning &amp; Post-Training</h3>
-      <p class="thread__body">I teach language models which earlier steps to focus on, so they reason more accurately with shorter answers.</p>
+      <p class="thread__num">01 &middot; Reason</p>
+      <h3 class="thread__title">LLM Post-Training</h3>
+      <p class="thread__body">I study how to improve reasoning with the supervision available in a model&rsquo;s own trajectories. In OPASD, I distilled a teacher&rsquo;s attention over the context the student could see, improving reasoning accuracy while reducing training rollout tokens.</p>
       <div class="thread__links">
         <a target="_blank" rel="noopener" href="{{ base }}/projects/opasd/">OPASD →</a>
       </div>
     </article>
 
     <article class="thread thread--2">
-      <p class="thread__num">02 · Perceive</p>
-      <h3 class="thread__title">Multimodal Learning</h3>
-      <p class="thread__body">I fuse complementary modalities, like video with body pose or time series with text, so models capture what any single view would miss.</p>
+      <p class="thread__num">02 &middot; Act</p>
+      <h3 class="thread__title">Reinforcement Learning</h3>
+      <p class="thread__body">I study how agents can learn from failed attempts when rewards are sparse. In LAGEA, I helped turn vision-language feedback on robot failures into stepwise rewards, improving task success and speeding up policy learning.</p>
       <div class="thread__links">
-        <a target="_blank" rel="noopener" href="{{ base }}/projects/countocc/">CountOCC →</a>
-        <a target="_blank" rel="noopener" href="{{ base }}/projects/signformer-gcn/">SignFormer-GCN →</a>
-        <a target="_blank" rel="noopener" href="{{ base }}/projects/t3time/">T3Time →</a>
+        <a target="_blank" rel="noopener" href="{{ base }}/projects/lagea/">LAGEA →</a>
       </div>
     </article>
 
     <article class="thread thread--3">
-      <p class="thread__num">03 · Act</p>
-      <h3 class="thread__title">Embodied AI</h3>
-      <p class="thread__body">I use vision–language models to explain why a robot failed and turn that feedback into rewards.</p>
+      <p class="thread__num">03 &middot; Represent</p>
+      <h3 class="thread__title">Representation Learning</h3>
+      <p class="thread__body">I build models that recover hidden object features, combine video and skeletal motion for sign language translation, and adapt the weight of temporal and spectral features to the forecast horizon.</p>
       <div class="thread__links">
-        <a target="_blank" rel="noopener" href="{{ base }}/projects/lagea/">LAGEA →</a>
+        <a target="_blank" rel="noopener" href="{{ base }}/projects/countocc/">CountOCC →</a>
+        <a target="_blank" rel="noopener" href="{{ base }}/projects/signformer-gcn/">SignFormer-GCN →</a>
+        <a target="_blank" rel="noopener" href="{{ base }}/projects/t3time/">T3Time →</a>
       </div>
     </article>
   </div>

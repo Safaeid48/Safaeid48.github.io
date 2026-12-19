@@ -5,7 +5,7 @@
    Tokens
    ========================================================================== */
 :root {
-  --bg: #fbfaf7;
+  --bg: #f5f2ea;
   --surface: #ffffff;
   --surface-2: #f4f1ea;
   --ink: #1b1a17;
@@ -30,25 +30,6 @@
   color-scheme: light;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #151412;
-    --surface: #1c1b18;
-    --surface-2: #23211e;
-    --ink: #ece8e1;
-    --ink-2: #cfc9bf;
-    --muted: #a39d93;
-    --faint: #7d776e;
-    --rule: #2f2c28;
-    --rule-strong: #3d3934;
-    --accent: #e09a85;
-    --accent-hover: #f0b6a4;
-    --accent-soft: #2c211d;
-    --figure-bg: #ffffff;
-    --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 8px 24px -12px rgba(0, 0, 0, .5);
-    color-scheme: dark;
-  }
-}
 
 /* ==========================================================================
    Base
@@ -405,11 +386,6 @@ p { margin: 0 0 1em; }
   text-decoration: none;
 }
 .thread__links a:hover { background: color-mix(in srgb, var(--c) 18%, var(--surface)); }
-@media (prefers-color-scheme: dark) {
-  .thread--1 { --c: #e09a85; }
-  .thread--2 { --c: #7fb7b0; }
-  .thread--3 { --c: #9fb0e8; }
-}
 
 /* ==========================================================================
    News
@@ -467,7 +443,6 @@ p { margin: 0 0 1em; }
   white-space: nowrap;
 }
 .badge--accent { background: var(--accent); color: #fff; }
-@media (prefers-color-scheme: dark) { .badge--accent { color: #1b1a17; } }
 .badge--outline { background: transparent; border: 1px solid var(--rule-strong); color: var(--muted); }
 
 .btn-row {
@@ -495,7 +470,6 @@ p { margin: 0 0 1em; }
 .btn svg { width: 14px; height: 14px; }
 .btn--primary { background: var(--ink); border-color: var(--ink); color: var(--bg); }
 .btn--primary:hover { background: var(--accent); border-color: var(--accent); color: #fff; }
-@media (prefers-color-scheme: dark) { .btn--primary:hover { color: #1b1a17; } }
 .btn--lg { padding: 8px 18px; font-size: 14.5px; }
 
 /* ==========================================================================

@@ -10,6 +10,7 @@ layout: default
   <header class="paper-hero">
     <div class="pub__meta">
       <span class="badge{% if page.badge_style %} badge--{{ page.badge_style }}{% endif %}">{{ page.venue_short }}</span>
+      {% if page.venue_secondary %}<span class="badge badge--outline">{{ page.venue_secondary }}</span>{% endif %}
       {% if page.status %}<span class="badge badge--outline">{{ page.status }}</span>{% endif %}
       {% for t in page.topics %}<span class="badge badge--outline">{{ t }}</span>{% endfor %}
     </div>

@@ -8,7 +8,7 @@ short_title: "OPASD"
 categories: research-completed
 venue: "Accepted at the International Conference on Learning Representations (ICLR 2027)"
 venue_short: "ICLR 2027"
-status: "New"
+badge_style: accent
 topics: ["LLM Reasoning", "Post-Training", "Distillation"]
 authors: '<span class="me">Safaeid Hossain Arib</span>, Rabeya Akter, Ismam Nur Swapnil, Md. Faiyaz Abdullah Sayeedi, Tasnim Mohiuddin, Md Mofijul Islam'
 authors_full: '<span class="me">Safaeid Hossain Arib</span><sup>1</sup>, Rabeya Akter<sup>2</sup>, Ismam Nur Swapnil<sup>1</sup>, Md. Faiyaz Abdullah Sayeedi<sup>3</sup>, Tasnim Mohiuddin<sup>4,*</sup>, Md Mofijul Islam<sup>5,*,‡</sup>'

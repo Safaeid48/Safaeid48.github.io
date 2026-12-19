@@ -1,7 +1,7 @@
 ---
 layout: publication
 permalink: /projects/countocc/
-order: 4
+order: 2
 title: "Counting Through Occlusion: Framework for Open World Amodal Counting"
 short_title: "CountOCC"
 categories: research-completed

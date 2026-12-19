@@ -348,9 +348,9 @@ p { margin: 0 0 1em; }
   text-transform: uppercase;
 }
 .research-headline {
-  max-width: 25ch;
+  max-width: 100%;
   margin: 0 0 28px;
-  font-size: clamp(28px, 4.2vw, 44px);
+  font-size: clamp(28px, 4.2vw, 40px);
   line-height: 1.14;
 }
 .threads {
@@ -473,38 +473,23 @@ p { margin: 0 0 1em; }
 /* ==========================================================================
    Publications
    ========================================================================== */
-.pubs {
-  display: grid;
-  gap: 18px;
-}
+.pubs { border-bottom: 1px solid var(--rule-strong); }
 
 .pub {
   display: grid;
-  grid-template-columns: 300px minmax(0, 1fr);
-  gap: 28px;
-  padding: 22px;
-  border: 1px solid var(--rule);
-  border-radius: 14px;
-  background: var(--surface);
-  transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease;
+  grid-template-columns: minmax(150px, 26%) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(18px, 3vw, 34px);
+  padding: 24px 0;
 }
-.pub:hover {
-  border-color: var(--rule-strong);
-  box-shadow: var(--shadow);
-}
-
+.pub + .pub { border-top: 1px solid var(--rule-strong); }
 .pub__media {
   display: block;
   align-self: center;
-  overflow: hidden;
-  border-radius: 10px;
+  border: 1px solid var(--rule);
+  background: var(--figure-bg);
 }
-.pub__media img {
-  width: 100%;
-  height: auto;
-  transition: transform .4s ease;
-}
-.pub:hover .pub__media img { transform: scale(1.035); }
+.pub__media img { width: 100%; height: auto; }
 
 .pub__meta {
   display: flex;
@@ -513,7 +498,16 @@ p { margin: 0 0 1em; }
   gap: 8px;
   margin-bottom: 8px;
 }
-.pub__year { color: var(--muted); font-size: 13px; }
+.pub__venue {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+}
+.pub__venue--accent { color: var(--accent); }
+.pub__links { display: flex; flex-wrap: wrap; gap: 6px 18px; }
+.pub__links a { font-size: 14px; font-weight: 600; }
 
 .pub__title {
   margin-bottom: 8px;
@@ -538,11 +532,6 @@ p { margin: 0 0 1em; }
   line-height: 1.6;
 }
 .pub__summary p { margin: 0; }
-
-.pub--featured {
-  border-color: color-mix(in srgb, var(--accent) 30%, var(--rule));
-  background: linear-gradient(180deg, color-mix(in srgb, var(--accent-soft) 55%, var(--surface)), var(--surface) 55%);
-}
 
 /* ==========================================================================
    Projects grid
@@ -965,7 +954,8 @@ p { margin: 0 0 1em; }
   .site-nav__links li:first-child,
   .site-nav__links li:nth-child(3) { display: none; }
   .section { padding-block: 48px 4px; }
-  .pub { grid-template-columns: 1fr; gap: 16px; padding: 16px; }
+  .pub { grid-template-columns: 1fr; gap: 16px; padding: 20px 0; }
+  .pub__media { max-width: 380px; align-self: start; }
   .pub__title { font-size: 19.5px; }
   .news li { grid-template-columns: 1fr; gap: 2px; }
   .timeline > li { grid-template-columns: 1fr; gap: 4px; }

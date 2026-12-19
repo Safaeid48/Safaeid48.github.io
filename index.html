@@ -53,15 +53,18 @@ show_map: true
   <!-- ============================ Publications ============================ -->
   <section class="section" id="publications" aria-labelledby="pubs-heading">
     <div class="section__head">
-      <h2 class="section__title" id="pubs-heading">Publications &amp; Preprints</h2>
+      <h2 class="section__title" id="pubs-heading">Selected Publications</h2>
       <a class="section__aside" href="https://scholar.google.com/citations?user=ETeF6sUAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar →</a>
     </div>
     <div class="pubs">
       {% assign pubs = site.categories['research-completed'] | sort: 'order' %}
       {% for pub in pubs %}
-        {% include pub-card.html pub=pub %}
+        {% unless pub.full_list_only %}
+          {% include pub-card.html pub=pub %}
+        {% endunless %}
       {% endfor %}
     </div>
+    <p class="publication-list-link"><a href="{{ '/publications/' | relative_url }}">All publications &rarr;</a></p>
   </section>
 
   <!-- ============================ Experience ============================ -->
@@ -138,21 +141,6 @@ show_map: true
         </div>
       </li>
     </ol>
-  </section>
-
-  <!-- ============================ Projects ============================ -->
-  <section class="section" id="projects" aria-labelledby="proj-heading">
-    <div class="section__head">
-      <h2 class="section__title" id="proj-heading">Selected Projects</h2>
-    </div>
-    <div class="proj-grid">
-      {% for post in site.posts %}{% if post.categories contains 'office-project' %}
-        {% include project-card.html project=post kicker='Industry' %}
-      {% endif %}{% endfor %}
-      {% for post in site.posts %}{% if post.categories contains 'course-project' %}
-        {% include project-card.html project=post kicker='Course project' %}
-      {% endif %}{% endfor %}
-    </div>
   </section>
 
 </div>

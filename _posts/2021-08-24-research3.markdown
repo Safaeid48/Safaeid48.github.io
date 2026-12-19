@@ -5,6 +5,7 @@ order: 7
 title: "Bornil: An Open-Source Sign Language Data Crowdsourcing Platform for AI Enabled Dialect-Agnostic Communication"
 short_title: "Bornil"
 categories: research-completed
+full_list_only: true
 venue: "arXiv preprint arXiv:2308.15402, 2023"
 venue_short: "arXiv 2023"
 topics: ["Datasets", "Sign Language", "Crowdsourcing"]

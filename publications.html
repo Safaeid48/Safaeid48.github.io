@@ -1,0 +1,19 @@
+---
+layout: default
+title: All Publications
+permalink: /publications/
+---
+<div class="container">
+  <section class="section" id="publications" aria-labelledby="pubs-heading">
+    <div class="section__head">
+      <h1 class="section__title" id="pubs-heading">All Publications</h1>
+      <a class="section__aside" href="https://scholar.google.com/citations?user=ETeF6sUAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar →</a>
+    </div>
+    <div class="pubs">
+      {% assign pubs = site.categories['research-completed'] | sort: 'order' %}
+      {% for pub in pubs %}
+        {% include pub-card.html pub=pub %}
+      {% endfor %}
+    </div>
+  </section>
+</div>

@@ -313,9 +313,10 @@ p { margin: 0 0 1em; }
 }
 
 .contact-list {
-  display: grid;
-  gap: 2px;
-  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  margin: 0 0 18px;
   padding: 0;
   list-style: none;
 }
@@ -933,7 +934,7 @@ p { margin: 0 0 1em; }
    ========================================================================== */
 @media (max-width: 860px) {
   .hero { grid-template-columns: 1fr; }
-  .hero__aside { position: static; order: -1; display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 20px; align-items: center; }
+  .hero__aside { position: static; order: -1; width: 150px; }
   .portrait { margin: 0; }
   .proj-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .threads { grid-template-columns: 1fr; }
@@ -958,7 +959,7 @@ p { margin: 0 0 1em; }
   .news li { grid-template-columns: 1fr; gap: 2px; }
   .timeline > li { grid-template-columns: 1fr; gap: 4px; }
   .proj-grid { grid-template-columns: 1fr; }
-  .hero__aside { grid-template-columns: 112px minmax(0, 1fr); }
+  .hero__aside { width: 112px; }
   .contact-list a { padding: 5px 6px; font-size: 14px; }
   .paper-hero { text-align: left; }
   .paper-hero .pub__meta, .paper-hero .btn-row { justify-content: flex-start; }

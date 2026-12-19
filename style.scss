@@ -24,8 +24,8 @@
   --sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
   --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;
 
-  --page: 1440px;
-  --gutter: clamp(18px, 5vw, 64px);
+  --page: 1030px;
+  --gutter: 18px;
   --nav-h: 60px;
   color-scheme: light;
 }
@@ -218,8 +218,8 @@ p { margin: 0 0 1em; }
    ========================================================================== */
 .hero {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) clamp(260px, 30vw, 420px);
-  gap: clamp(28px, 5vw, 64px);
+  grid-template-columns: minmax(0, 1fr) 232px;
+  gap: 24px;
   align-items: start;
   padding-block: clamp(40px, 7vw, 76px) 8px;
 }
@@ -242,7 +242,6 @@ p { margin: 0 0 1em; }
 }
 
 
-.hero__bio { max-width: 70ch; }
 .hero__bio p { font-size: 16px; line-height: 1.55; }
 
 .phd-note {
@@ -363,9 +362,9 @@ p { margin: 0 0 1em; }
 .news li:last-child { padding-bottom: 36px; }
 .news li {
   display: grid;
-  grid-template-columns: 92px minmax(0, 1fr);
-  gap: 20px;
-  padding: 12px 0;
+  grid-template-columns: 76px minmax(0, 1fr);
+  gap: 12px;
+  padding: 7px 0;
   border-bottom: 1px dashed var(--rule);
 }
 .news li:last-child { border-bottom: 0; }
@@ -376,7 +375,7 @@ p { margin: 0 0 1em; }
   padding-top: 2px;
   white-space: nowrap;
 }
-.news p { margin: 0; font-size: 15.5px; }
+.news p { margin: 0; font-size: 15px; line-height: 1.5; }
 .news .badge { margin-right: 6px; vertical-align: 1px; }
 
 

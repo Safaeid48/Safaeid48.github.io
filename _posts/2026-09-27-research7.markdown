@@ -6,8 +6,8 @@ featured: true
 title: "Teach Yourself Where to Look: On-Policy Attention Self-Distillation for Reasoning"
 short_title: "OPASD"
 categories: research-completed
-venue: "arXiv preprint arXiv:2609.33200, 2026"
-venue_short: "arXiv 2026"
+venue: "Accepted at the International Conference on Learning Representations (ICLR 2027)"
+venue_short: "ICLR 2027"
 status: "New"
 topics: ["LLM Reasoning", "Post-Training", "Distillation"]
 authors: '<span class="me">Safaeid Hossain Arib</span>, Rabeya Akter, Ismam Nur Swapnil, Md. Faiyaz Abdullah Sayeedi, Tasnim Mohiuddin, Md Mofijul Islam'

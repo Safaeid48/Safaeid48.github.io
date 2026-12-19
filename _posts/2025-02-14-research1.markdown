@@ -9,6 +9,7 @@ categories: research-completed
 venue: "PLOS ONE 20(2): e0316298, 2025 · Accepted at the WiML Workshop, NeurIPS 2025"
 venue_short: "PLOS ONE 2025"
 venue_secondary: "WiML Workshop, NeurIPS 2025"
+extended_abstract: https://neurips.cc/virtual/2025/loc/san-diego/133759
 badge_style: accent
 topics: ["Sign Language", "Graph Networks", "Transformers"]
 authors: '<span class="me">Safaeid Hossain Arib</span>, Rabeya Akter, Sejuti Rahman, Shafin Rahman'

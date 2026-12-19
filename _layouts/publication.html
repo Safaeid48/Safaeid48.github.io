@@ -10,7 +10,7 @@ layout: default
   <header class="paper-hero">
     <div class="pub__meta">
       <span class="badge{% if page.badge_style %} badge--{{ page.badge_style }}{% endif %}">{{ page.venue_short }}</span>
-      {% if page.venue_secondary %}<span class="badge badge--outline">{{ page.venue_secondary }}</span>{% endif %}
+      {% if page.venue_secondary %}<span class="badge{% if page.badge_style %} badge--{{ page.badge_style }}{% endif %}">{{ page.venue_secondary }}</span>{% endif %}
       {% if page.status %}<span class="badge badge--outline">{{ page.status }}</span>{% endif %}
       {% for t in page.topics %}<span class="badge badge--outline">{{ t }}</span>{% endfor %}
     </div>
@@ -22,6 +22,7 @@ layout: default
     <div class="btn-row">
       {% assign paper_link = page.paper | default: page.arxiv %}
       {% if paper_link %}<a class="btn btn--primary btn--lg" href="{{ paper_link }}" target="_blank" rel="noopener">{% include icon.html name='paper' %}Paper</a>{% endif %}
+      {% if page.extended_abstract %}<a class="btn btn--lg" href="{{ page.extended_abstract }}" target="_blank" rel="noopener">Extended abstract</a>{% endif %}
       {% if page.code %}<a class="btn btn--lg" href="{{ page.code }}" target="_blank" rel="noopener">{% include icon.html name='code' %}Code</a>{% endif %}
       {% if page.bibtex %}<a class="btn btn--lg" href="#citation">{% include icon.html name='quote' %}BibTeX</a>{% endif %}
     </div>

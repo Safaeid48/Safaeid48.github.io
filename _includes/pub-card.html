@@ -6,8 +6,7 @@
   </a>
   <div>
     <div class="pub__meta">
-      <span class="pub__venue{% if p.badge_style == 'accent' %} pub__venue--accent{% endif %}">{{ p.venue_short }}</span>
-      {% if p.venue_secondary %}<span class="pub__venue">{{ p.venue_secondary }}</span>{% endif %}
+      <span class="pub__venue{% if p.badge_style == 'accent' %} pub__venue--accent{% endif %}">{{ p.venue_short }}{% if p.venue_secondary %}; {{ p.venue_secondary }}{% endif %}</span>
       {% if p.status %}<span class="badge badge--outline">{{ p.status }}</span>{% endif %}
     </div>
     <h3 class="pub__title"><a href="{{ page_url }}" target="_blank" rel="noopener">{{ p.title }}</a></h3>
@@ -17,6 +16,7 @@
       <a href="{{ page_url }}" target="_blank" rel="noopener">Project page <span aria-hidden="true">&#8599;</span></a>
       {% assign paper_link = p.paper | default: p.arxiv %}
       {% if paper_link %}<a href="{{ paper_link }}" target="_blank" rel="noopener">Paper <span aria-hidden="true">&#8599;</span></a>{% endif %}
+      {% if p.extended_abstract %}<a href="{{ p.extended_abstract }}" target="_blank" rel="noopener">Extended abstract <span aria-hidden="true">&#8599;</span></a>{% endif %}
       {% if p.code %}<a href="{{ p.code }}" target="_blank" rel="noopener">Code <span aria-hidden="true">&#8599;</span></a>{% endif %}
     </div>
   </div>

@@ -339,42 +339,38 @@ p { margin: 0 0 1em; }
 /* ==========================================================================
    Research threads
    ========================================================================== */
-.research-intro {
-  max-width: none;
-  margin-bottom: 28px;
-  color: var(--ink-2);
-  font-size: 16.5px;
-  line-height: 1.7;
+.research-label {
+  margin: 0 0 12px;
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .1em;
+  text-transform: uppercase;
 }
-.research-intro em, .research-intro strong { color: var(--ink); }
-
+.research-headline {
+  max-width: 25ch;
+  margin: 0 0 28px;
+  font-size: clamp(28px, 4.2vw, 44px);
+  line-height: 1.14;
+}
 .threads {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px;
+  border-top: 1px solid var(--rule-strong);
 }
 .thread {
   --c: var(--accent);
   display: flex;
   flex-direction: column;
-  padding: 22px 22px 20px;
-  border: 1px solid var(--rule);
-  border-top: 3px solid var(--c);
-  border-radius: 12px;
-  background: var(--surface);
+  min-width: 0;
+  padding: 20px 16px 0;
 }
+.thread:first-child { padding-left: 0; }
+.thread:last-child { padding-right: 0; }
+.thread + .thread { border-left: 1px solid var(--rule-strong); }
 .thread--1 { --c: #8a2b1f; }
 .thread--2 { --c: #2f5d62; }
 .thread--3 { --c: #3d4f8a; }
-.thread__num {
-  margin: 0 0 8px;
-  color: var(--c);
-  font-family: var(--mono);
-  font-size: 12.5px;
-  font-weight: 600;
-  letter-spacing: .08em;
-  text-transform: uppercase;
-}
 .thread__title { margin-bottom: 10px; font-size: 20px; font-weight: 500; }
 .thread__body { flex: 1; margin: 0 0 18px; font-size: 15px; line-height: 1.65; }
 .thread__links { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -954,6 +950,8 @@ p { margin: 0 0 1em; }
   .portrait { margin: 0; }
   .proj-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .threads { grid-template-columns: 1fr; }
+  .thread { padding: 16px 0; }
+  .thread + .thread { border-left: 0; border-top: 1px solid var(--rule); }
   .figure-row { flex-direction: column; }
   .code-pair { grid-template-columns: 1fr; }
 }

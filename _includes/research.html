@@ -1,33 +1,28 @@
 {% assign base = site.baseurl %}
 <section class="section" id="research" aria-labelledby="research-heading">
-  <div class="section__head">
-    <h2 class="section__title" id="research-heading">Research</h2>
-  </div>
-  <p class="research-intro">My work studies how to improve reasoning through post-training, use feedback to guide reinforcement learning, and learn representations that preserve useful evidence across modalities. Across these areas, I aim to help models learn more efficiently and transfer what they learn to new tasks.</p>
+  <p class="research-label">Research Focus</p>
+  <h2 class="research-headline" id="research-heading">Helping models learn efficiently and generalize to new tasks.</h2>
 
   <div class="threads">
     <article class="thread thread--1">
-      <p class="thread__num">01 &middot; Reason</p>
       <h3 class="thread__title">LLM Post-Training</h3>
-      <p class="thread__body">I study how to improve reasoning with the supervision available in a model&rsquo;s own trajectories. In OPASD, I distilled a teacher&rsquo;s attention over the context the student could see, improving reasoning accuracy while reducing training rollout tokens.</p>
+      <p class="thread__body">Improving language model reasoning through on-policy distillation and richer supervision from a teacher.</p>
       <div class="thread__links">
         <a target="_blank" rel="noopener" href="{{ base }}/projects/opasd/">OPASD →</a>
       </div>
     </article>
 
     <article class="thread thread--2">
-      <p class="thread__num">02 &middot; Act</p>
       <h3 class="thread__title">Reinforcement Learning</h3>
-      <p class="thread__body">I study how agents can learn from failed attempts when rewards are sparse. In LAGEA, I helped turn vision-language feedback on robot failures into stepwise rewards, improving task success and speeding up policy learning.</p>
+      <p class="thread__body">Turning feedback from failed attempts into rewards that help agents learn more efficiently.</p>
       <div class="thread__links">
         <a target="_blank" rel="noopener" href="{{ base }}/projects/lagea/">LAGEA →</a>
       </div>
     </article>
 
     <article class="thread thread--3">
-      <p class="thread__num">03 &middot; Represent</p>
       <h3 class="thread__title">Representation Learning</h3>
-      <p class="thread__body">I build models that recover hidden object features, combine video and skeletal motion for sign language translation, and adapt the weight of temporal and spectral features to the forecast horizon.</p>
+      <p class="thread__body">Combining visual, structural, and temporal features to improve counting, translation, and forecasting.</p>
       <div class="thread__links">
         <a target="_blank" rel="noopener" href="{{ base }}/projects/countocc/">CountOCC →</a>
         <a target="_blank" rel="noopener" href="{{ base }}/projects/signformer-gcn/">SignFormer-GCN →</a>

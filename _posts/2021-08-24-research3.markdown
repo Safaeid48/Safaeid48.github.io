@@ -71,7 +71,7 @@ bibtex: |
 <h2>Benchmark</h2>
 <p class="kicker">BornilDB test set · BLEU</p>
 <p>A deep-learning model trained on the collected data gives a first benchmark. As expected for a new, low-resource language, scores are highest on short sentences and fall as sentences get longer.</p>
-<div class="table-wrap">
+<div class="table-wrap" tabindex="0" role="region" aria-label="BornilDB recognition benchmarks">
 <table>
   <thead><tr><th>Sentence length</th><th>Samples</th><th>BLEU-1</th><th>BLEU-2</th><th>BLEU-3</th><th>BLEU-4</th></tr></thead>
   <tbody>

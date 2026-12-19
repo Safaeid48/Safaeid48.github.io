@@ -220,7 +220,7 @@ p { margin: 0 0 1em; }
   display: grid;
   grid-template-columns: minmax(0, 1fr) 232px;
   gap: 24px;
-  align-items: start;
+  align-items: center;
   padding-block: clamp(40px, 7vw, 76px) 8px;
 }
 
@@ -242,22 +242,31 @@ p { margin: 0 0 1em; }
 }
 
 
-.hero__bio p { font-size: 16px; line-height: 1.55; }
-
-.phd-note {
-  margin: 16px 0 0;
-  color: var(--ink-2);
-  font-weight: 500;
+.hero__bio p {
+  font-size: 16px;
+  line-height: 1.55;
+  text-align: justify;
+  text-wrap: balance;
 }
 
-.hero__aside {
-  position: sticky;
-  top: calc(var(--nav-h) + 24px);
+.phd-note {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 16px 0 0;
+  color: var(--ink);
+  font-weight: 600;
+}
+.phd-note svg {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  color: var(--accent);
 }
 
 .portrait {
   position: relative;
-  margin: 0 0 20px;
+  margin: 0;
 }
 .portrait img {
   width: 100%;
@@ -589,6 +598,15 @@ p { margin: 0 0 1em; }
 /* ==========================================================================
    Paper / project pages
    ========================================================================== */
+.paper-back {
+  display: inline-block;
+  margin-top: 20px;
+  color: var(--muted);
+  font-size: 14px;
+  text-underline-offset: 3px;
+}
+.paper-back:hover { color: var(--accent); }
+.paper-back + .paper-hero { padding-top: clamp(24px, 4vw, 44px); }
 .paper-hero {
   padding-block: clamp(36px, 6vw, 64px) 0;
   text-align: center;
@@ -804,6 +822,10 @@ p { margin: 0 0 1em; }
   border-radius: 12px;
   background: var(--surface);
 }
+.table-wrap:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
 .table-wrap table {
   width: 100%;
   border-collapse: collapse;
@@ -890,8 +912,8 @@ p { margin: 0 0 1em; }
    ========================================================================== */
 @media (max-width: 860px) {
   .hero { grid-template-columns: 1fr; }
-  .hero__aside { position: static; order: -1; width: 150px; }
-  .portrait { margin: 0; }
+  .hero__bio p { text-align: start; text-wrap: pretty; }
+  .hero__aside { order: -1; width: 150px; }
   .proj-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .threads { grid-template-columns: 1fr; }
   .thread { padding: 16px 0; }

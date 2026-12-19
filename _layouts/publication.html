@@ -7,6 +7,7 @@ layout: default
 {% assign next_idx = idx | plus: 1 %}
 
 <article class="container">
+  <a class="paper-back" href="{{ '/publications/' | relative_url }}">&larr; All publications</a>
   <header class="paper-hero">
     <div class="pub__meta">
       <span class="badge{% if page.badge_style %} badge--{{ page.badge_style }}{% endif %}">{{ page.venue_short }}</span>

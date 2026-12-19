@@ -65,7 +65,7 @@ bibtex: |
 
 <h2>Results</h2>
 <p class="kicker">Validation accuracy by modality</p>
-<div class="table-wrap">
+<div class="table-wrap" tabindex="0" role="region" aria-label="Activity recognition results">
 <table>
   <thead><tr><th>Modality</th><th>Accuracy</th></tr></thead>
   <tbody>
